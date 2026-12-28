@@ -1,11 +1,40 @@
 {
-  "version": 1,
+  "version": 2,
+  "categories": {
+    "browsers": {
+      "en": "Browsers",
+      "es": "Navegadores"
+    },
+    "development": {
+      "en": "Development",
+      "es": "Desarrollo"
+    },
+    "communication": {
+      "en": "Communication",
+      "es": "Comunicación"
+    },
+    "office": {
+      "en": "Office & Utilities",
+      "es": "Ofimática y utilidades"
+    },
+    "multimedia": {
+      "en": "Multimedia",
+      "es": "Multimedia"
+    },
+    "system": {
+      "en": "System & Virtualization",
+      "es": "Sistema y virtualización"
+    }
+  },
   "apps": [
     {
       "id": "firefox",
       "name": "Firefox",
-      "category": "Navegadores",
-      "description": "Navegador web libre de Mozilla, rápido y centrado en la privacidad.",
+      "category": "browsers",
+      "description": {
+        "en": "Mozilla's free and open-source web browser, fast and focused on privacy.",
+        "es": "Navegador web libre de Mozilla, rápido y centrado en la privacidad."
+      },
       "icon": "firefox",
       "type": "module",
       "moduleId": "firefox",
@@ -14,8 +43,11 @@
     {
       "id": "chrome",
       "name": "Google Chrome",
-      "category": "Navegadores",
-      "description": "Navegador web de Google con sincronización y amplia compatibilidad.",
+      "category": "browsers",
+      "description": {
+        "en": "Google's web browser with syncing and broad compatibility.",
+        "es": "Navegador web de Google con sincronización y amplia compatibilidad."
+      },
       "icon": "google-chrome",
       "type": "module",
       "moduleId": "chrome",
@@ -25,8 +57,11 @@
     {
       "id": "cursor",
       "name": "Cursor",
-      "category": "Desarrollo",
-      "description": "Editor de código con inteligencia artificial integrada.",
+      "category": "development",
+      "description": {
+        "en": "Code editor with built-in artificial intelligence.",
+        "es": "Editor de código con inteligencia artificial integrada."
+      },
       "icon": "cursor",
       "type": "module",
       "moduleId": "cursor",
@@ -35,8 +70,11 @@
     {
       "id": "zed",
       "name": "Zed",
-      "category": "Desarrollo",
-      "description": "Editor de código ultrarrápido escrito en Rust.",
+      "category": "development",
+      "description": {
+        "en": "Extremely fast code editor written in Rust.",
+        "es": "Editor de código ultrarrápido escrito en Rust."
+      },
       "icon": "dev.zed.Zed",
       "type": "module",
       "moduleId": "zed",
@@ -45,8 +83,11 @@
     {
       "id": "grok-bot",
       "name": "Grok Bot",
-      "category": "Desarrollo",
-      "description": "Asistente de escritorio de Grok Bot integrado en el sistema.",
+      "category": "development",
+      "description": {
+        "en": "Grok Bot desktop assistant integrated into the system.",
+        "es": "Asistente de escritorio de Grok Bot integrado en el sistema."
+      },
       "icon": "grok-bot",
       "type": "module",
       "moduleId": "grok-bot",
@@ -55,8 +96,11 @@
     {
       "id": "gitnuro",
       "name": "Gitnuro",
-      "category": "Desarrollo",
-      "description": "Cliente gráfico de Git limpio y multiplataforma.",
+      "category": "development",
+      "description": {
+        "en": "Clean, cross-platform graphical Git client.",
+        "es": "Cliente gráfico de Git limpio y multiplataforma."
+      },
       "icon": "git",
       "type": "module",
       "moduleId": "gitnuro",
@@ -65,8 +109,11 @@
     {
       "id": "filezilla",
       "name": "FileZilla",
-      "category": "Desarrollo",
-      "description": "Cliente FTP, FTPS y SFTP para transferir archivos a servidores.",
+      "category": "development",
+      "description": {
+        "en": "FTP, FTPS, and SFTP client for transferring files to servers.",
+        "es": "Cliente FTP, FTPS y SFTP para transferir archivos a servidores."
+      },
       "icon": "filezilla",
       "type": "nixpkgs",
       "attr": "filezilla",
@@ -76,8 +123,11 @@
     {
       "id": "beekeeper-studio",
       "name": "Beekeeper Studio",
-      "category": "Desarrollo",
-      "description": "Editor SQL y gestor moderno de bases de datos.",
+      "category": "development",
+      "description": {
+        "en": "SQL editor and modern database management tool.",
+        "es": "Editor SQL y gestor moderno de bases de datos."
+      },
       "icon": "beekeeper-studio",
       "type": "module",
       "moduleId": "beekeeper-studio",
@@ -86,8 +136,11 @@
     {
       "id": "postman",
       "name": "Postman",
-      "category": "Desarrollo",
-      "description": "Plataforma para probar, depurar y documentar APIs HTTP.",
+      "category": "development",
+      "description": {
+        "en": "Platform for testing, debugging, and documenting HTTP APIs.",
+        "es": "Plataforma para probar, depurar y documentar APIs HTTP."
+      },
       "icon": "postman",
       "type": "module",
       "moduleId": "postman",
@@ -96,8 +149,11 @@
     {
       "id": "telegram",
       "name": "Telegram",
-      "category": "Comunicación",
-      "description": "Aplicación de mensajería rápida y sincronizada en la nube.",
+      "category": "communication",
+      "description": {
+        "en": "Fast messaging app with cloud synchronization.",
+        "es": "Aplicación de mensajería rápida y sincronizada en la nube."
+      },
       "icon": "telegram",
       "type": "nixpkgs",
       "attr": "telegram-desktop",
@@ -107,8 +163,11 @@
     {
       "id": "thunderbird",
       "name": "Thunderbird",
-      "category": "Comunicación",
-      "description": "Cliente de correo electrónico, calendario y contactos.",
+      "category": "communication",
+      "description": {
+        "en": "Email, calendar, and contacts client.",
+        "es": "Cliente de correo electrónico, calendario y contactos."
+      },
       "icon": "thunderbird",
       "type": "nixpkgs",
       "attr": "thunderbird",
@@ -118,8 +177,11 @@
     {
       "id": "libreoffice",
       "name": "LibreOffice",
-      "category": "Ofimática y utilidades",
-      "description": "Suite ofimática completa con corrector ortográfico en español.",
+      "category": "office",
+      "description": {
+        "en": "Complete office suite with a Spanish spell checker.",
+        "es": "Suite ofimática completa con corrector ortográfico en español."
+      },
       "icon": "libreoffice-startcenter",
       "type": "module",
       "moduleId": "libreoffice",
@@ -127,9 +189,15 @@
     },
     {
       "id": "kde-utilities",
-      "name": "Utilidades KDE",
-      "category": "Ofimática y utilidades",
-      "description": "Pack esencial: Okular (PDF), Gwenview (imágenes), Kate, KCalc y Ark.",
+      "name": {
+        "en": "KDE Utilities",
+        "es": "Utilidades KDE"
+      },
+      "category": "office",
+      "description": {
+        "en": "Essential bundle: Okular (PDF), Gwenview (images), Kate, KCalc, and Ark.",
+        "es": "Pack esencial: Okular (PDF), Gwenview (imágenes), Kate, KCalc y Ark."
+      },
       "icon": "applications-utilities",
       "type": "module",
       "moduleId": "kde-utilities",
@@ -138,8 +206,11 @@
     {
       "id": "motrix",
       "name": "Motrix",
-      "category": "Ofimática y utilidades",
-      "description": "Gestor de descargas rápido compatible con HTTP, FTP y torrents.",
+      "category": "office",
+      "description": {
+        "en": "Fast download manager supporting HTTP, FTP, and torrents.",
+        "es": "Gestor de descargas rápido compatible con HTTP, FTP y torrents."
+      },
       "icon": "folder-download",
       "type": "module",
       "moduleId": "motrix",
@@ -148,8 +219,11 @@
     {
       "id": "vorta",
       "name": "Vorta",
-      "category": "Ofimática y utilidades",
-      "description": "Copias de seguridad cifradas y deduplicadas con BorgBackup.",
+      "category": "office",
+      "description": {
+        "en": "Encrypted, deduplicated backups with BorgBackup.",
+        "es": "Copias de seguridad cifradas y deduplicadas con BorgBackup."
+      },
       "icon": "drive-harddisk",
       "type": "module",
       "moduleId": "vorta",
@@ -157,9 +231,15 @@
     },
     {
       "id": "autofirma",
-      "name": "AutoFirma y FNMT",
-      "category": "Ofimática y utilidades",
-      "description": "Herramientas de firma electrónica y certificados de la Administración.",
+      "name": {
+        "en": "AutoFirma & FNMT",
+        "es": "AutoFirma y FNMT"
+      },
+      "category": "office",
+      "description": {
+        "en": "Electronic signature tools and government certificates.",
+        "es": "Herramientas de firma electrónica y certificados de la Administración."
+      },
       "icon": "document-sign",
       "type": "module",
       "moduleId": "autofirma",
@@ -168,8 +248,11 @@
     {
       "id": "spotify",
       "name": "Spotify",
-      "category": "Multimedia",
-      "description": "Música y pódcasts en streaming.",
+      "category": "multimedia",
+      "description": {
+        "en": "Streaming music and podcasts.",
+        "es": "Música y pódcasts en streaming."
+      },
       "icon": "spotify",
       "type": "module",
       "moduleId": "spotify",
@@ -178,8 +261,11 @@
     {
       "id": "vlc",
       "name": "VLC",
-      "category": "Multimedia",
-      "description": "Reproductor multimedia universal compatible con casi cualquier formato.",
+      "category": "multimedia",
+      "description": {
+        "en": "Universal media player compatible with almost any format.",
+        "es": "Reproductor multimedia universal compatible con casi cualquier formato."
+      },
       "icon": "vlc",
       "type": "nixpkgs",
       "attr": "vlc",
@@ -189,8 +275,11 @@
     {
       "id": "docker",
       "name": "Docker",
-      "category": "Sistema y virtualización",
-      "description": "Motor de contenedores con Docker Compose y lazydocker configurados.",
+      "category": "system",
+      "description": {
+        "en": "Container engine with Docker Compose and lazydocker preconfigured.",
+        "es": "Motor de contenedores con Docker Compose y lazydocker configurados."
+      },
       "icon": "utilities-terminal",
       "type": "module",
       "moduleId": "docker",
@@ -199,8 +288,11 @@
     {
       "id": "virt-manager",
       "name": "Virt-Manager",
-      "category": "Sistema y virtualización",
-      "description": "Máquinas virtuales QEMU/KVM con TPM virtual y redirección USB.",
+      "category": "system",
+      "description": {
+        "en": "QEMU/KVM virtual machines with virtual TPM and USB redirection.",
+        "es": "Máquinas virtuales QEMU/KVM con TPM virtual y redirección USB."
+      },
       "icon": "virt-manager",
       "type": "module",
       "moduleId": "virt-manager",
