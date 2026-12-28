@@ -81,6 +81,19 @@
       "tryAttr": "zed-editor"
     },
     {
+      "id": "vscode",
+      "name": "Visual Studio Code",
+      "category": "development",
+      "description": {
+        "en": "Popular source-code editor by Microsoft with extensions and integrated terminal.",
+        "es": "Editor de código de Microsoft con extensiones y terminal integrado."
+      },
+      "icon": "vscode",
+      "type": "nixpkgs",
+      "attr": "vscode",
+      "tryAttr": "vscode"
+    },
+    {
       "id": "grok-bot",
       "name": "Grok Bot",
       "category": "development",
