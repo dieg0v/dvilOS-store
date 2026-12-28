@@ -1,10 +1,14 @@
-# dvilOS Store Catalog
+<p align="center">
+  <img src="docs/dvilos-logo.png" alt="dvilOS logo" width="112" height="112" />
+</p>
 
-Catálogo curado de aplicaciones para **dvilOS Store**.
+<h1 align="center">dvilOS Store Catalog</h1>
 
-La tienda de `dvilOS` descarga `catalog.json` desde la rama `main` de este repositorio (con caché local por si no hay conexión). Cualquier cambio que subas aquí aparecerá automáticamente en **dvilOS Store** al pulsar **Actualizar** sin necesidad de publicar una versión nueva de `dvilOS`.
+Curated application catalog for **dvilOS Store**, the native software center in [dvilOS](https://github.com/dieg0v/dvilOS).
 
-## Formato de `catalog.json`
+`dvilOS Store` fetches `catalog.json` directly from the `main` branch of this repository (with a local cache for offline use). Any changes pushed here appear in **dvilOS Store** as soon as you click **Actualizar** — no new `dvilOS` release required.
+
+## `catalog.json` Format
 
 ```json
 {
@@ -24,26 +28,26 @@ La tienda de `dvilOS` descarga `catalog.json` desde la rama `main` de este repos
 }
 ```
 
-### Campos de cada aplicación
+### Application Fields
 
-- `id`: identificador único en minúsculas (por ejemplo `"gimp"`).
-- `name`: nombre visible en la tienda.
-- `category`: categoría para agrupar y filtrar (por ejemplo `"Navegadores"`, `"Desarrollo"`, `"Comunicación"`, `"Ofimática y utilidades"`, `"Multimedia"`, `"Sistema y virtualización"`).
-- `description`: descripción corta en español.
-- `icon`: nombre de icono estándar freedesktop/KDE (si no está instalado, la tienda usa un icono genérico).
+- `id`: unique lowercase identifier (e.g. `"gimp"`).
+- `name`: display name shown in the store.
+- `category`: category used for grouping and filtering (e.g. `"Navegadores"`, `"Desarrollo"`, `"Comunicación"`, `"Ofimática y utilidades"`, `"Multimedia"`, `"Sistema y virtualización"`).
+- `description`: short description shown in the store UI.
+- `icon`: standard freedesktop/KDE icon name (falls back to a generic icon if not installed).
 - `type`:
-  - `"nixpkgs"`: paquete estándar de Nixpkgs. Requiere `"attr"` (nombre del atributo en `nixpkgs`, por ejemplo `"obsidian"` o `"kdePackages.kdenlive"`). Se guarda en `extraPackages` de `/etc/dvilos/local.nix`.
-  - `"module"`: módulo gestionado por `dvilOS` (para servicios o integraciones como `firefox`, `docker`, `virt-manager`, `autofirma` o `grok-bot`). Requiere `"moduleId"` coincidente con `modules/apps-catalog.nix`. Se guarda en `selectedApps` de `/etc/dvilos/local.nix`.
-- `tryAttr` *(opcional)*: atributo de Nixpkgs usado por el botón **Probar** (`nix run`). Usa `null` u omítelo en servicios de sistema que no se pueden probar con `nix run`.
+  - `"nixpkgs"`: standard Nixpkgs package. Requires `"attr"` (attribute path in `nixpkgs`, such as `"obsidian"` or `"kdePackages.kdenlive"`). Stored in `extraPackages` inside `/etc/dvilos/local.nix`.
+  - `"module"`: `dvilOS`-managed module for services or integrations (such as `firefox`, `docker`, `virt-manager`, `autofirma`, or `grok-bot`). Requires `"moduleId"` matching `modules/apps-catalog.nix`. Stored in `selectedApps` inside `/etc/dvilos/local.nix`.
+- `tryAttr` *(optional)*: Nixpkgs attribute used by the **Probar** (`nix run`) button. Omit or set to `null` for system services that cannot be launched with `nix run`.
 
-## Añadir o quitar una aplicación
+## Adding or Removing an Application
 
-1. Edita `catalog.json` y añade, modifica o elimina la entrada correspondiente.
-2. Valida el JSON:
+1. Edit `catalog.json` to add, update, or remove an entry.
+2. Validate the JSON:
    ```bash
    python3 -m json.tool catalog.json > /dev/null
    ```
-3. Haz commit y push a `main`:
+3. Commit and push to `main`:
    ```bash
    git add catalog.json
    git commit -m "Update store catalog"
