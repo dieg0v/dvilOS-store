@@ -1,0 +1,210 @@
+{
+  "version": 1,
+  "apps": [
+    {
+      "id": "firefox",
+      "name": "Firefox",
+      "category": "Navegadores",
+      "description": "Navegador web libre de Mozilla, rápido y centrado en la privacidad.",
+      "icon": "firefox",
+      "type": "module",
+      "moduleId": "firefox",
+      "tryAttr": "firefox"
+    },
+    {
+      "id": "chrome",
+      "name": "Google Chrome",
+      "category": "Navegadores",
+      "description": "Navegador web de Google con sincronización y amplia compatibilidad.",
+      "icon": "google-chrome",
+      "type": "module",
+      "moduleId": "chrome",
+      "attr": "google-chrome",
+      "tryAttr": "google-chrome"
+    },
+    {
+      "id": "cursor",
+      "name": "Cursor",
+      "category": "Desarrollo",
+      "description": "Editor de código con inteligencia artificial integrada.",
+      "icon": "cursor",
+      "type": "module",
+      "moduleId": "cursor",
+      "tryAttr": "code-cursor"
+    },
+    {
+      "id": "zed",
+      "name": "Zed",
+      "category": "Desarrollo",
+      "description": "Editor de código ultrarrápido escrito en Rust.",
+      "icon": "dev.zed.Zed",
+      "type": "module",
+      "moduleId": "zed",
+      "tryAttr": "zed-editor"
+    },
+    {
+      "id": "grok-bot",
+      "name": "Grok Bot",
+      "category": "Desarrollo",
+      "description": "Asistente de escritorio de Grok Bot integrado en el sistema.",
+      "icon": "grok-bot",
+      "type": "module",
+      "moduleId": "grok-bot",
+      "tryAttr": null
+    },
+    {
+      "id": "gitnuro",
+      "name": "Gitnuro",
+      "category": "Desarrollo",
+      "description": "Cliente gráfico de Git limpio y multiplataforma.",
+      "icon": "git",
+      "type": "module",
+      "moduleId": "gitnuro",
+      "tryAttr": "gitnuro"
+    },
+    {
+      "id": "filezilla",
+      "name": "FileZilla",
+      "category": "Desarrollo",
+      "description": "Cliente FTP, FTPS y SFTP para transferir archivos a servidores.",
+      "icon": "filezilla",
+      "type": "nixpkgs",
+      "attr": "filezilla",
+      "moduleId": "filezilla",
+      "tryAttr": "filezilla"
+    },
+    {
+      "id": "beekeeper-studio",
+      "name": "Beekeeper Studio",
+      "category": "Desarrollo",
+      "description": "Editor SQL y gestor moderno de bases de datos.",
+      "icon": "beekeeper-studio",
+      "type": "module",
+      "moduleId": "beekeeper-studio",
+      "tryAttr": "beekeeper-studio"
+    },
+    {
+      "id": "postman",
+      "name": "Postman",
+      "category": "Desarrollo",
+      "description": "Plataforma para probar, depurar y documentar APIs HTTP.",
+      "icon": "postman",
+      "type": "module",
+      "moduleId": "postman",
+      "tryAttr": "postman"
+    },
+    {
+      "id": "telegram",
+      "name": "Telegram",
+      "category": "Comunicación",
+      "description": "Aplicación de mensajería rápida y sincronizada en la nube.",
+      "icon": "telegram",
+      "type": "nixpkgs",
+      "attr": "telegram-desktop",
+      "moduleId": "telegram",
+      "tryAttr": "telegram-desktop"
+    },
+    {
+      "id": "thunderbird",
+      "name": "Thunderbird",
+      "category": "Comunicación",
+      "description": "Cliente de correo electrónico, calendario y contactos.",
+      "icon": "thunderbird",
+      "type": "nixpkgs",
+      "attr": "thunderbird",
+      "moduleId": "thunderbird",
+      "tryAttr": "thunderbird"
+    },
+    {
+      "id": "libreoffice",
+      "name": "LibreOffice",
+      "category": "Ofimática y utilidades",
+      "description": "Suite ofimática completa con corrector ortográfico en español.",
+      "icon": "libreoffice-startcenter",
+      "type": "module",
+      "moduleId": "libreoffice",
+      "tryAttr": "libreoffice-qt6"
+    },
+    {
+      "id": "kde-utilities",
+      "name": "Utilidades KDE",
+      "category": "Ofimática y utilidades",
+      "description": "Pack esencial: Okular (PDF), Gwenview (imágenes), Kate, KCalc y Ark.",
+      "icon": "applications-utilities",
+      "type": "module",
+      "moduleId": "kde-utilities",
+      "tryAttr": null
+    },
+    {
+      "id": "motrix",
+      "name": "Motrix",
+      "category": "Ofimática y utilidades",
+      "description": "Gestor de descargas rápido compatible con HTTP, FTP y torrents.",
+      "icon": "folder-download",
+      "type": "module",
+      "moduleId": "motrix",
+      "tryAttr": "motrix"
+    },
+    {
+      "id": "vorta",
+      "name": "Vorta",
+      "category": "Ofimática y utilidades",
+      "description": "Copias de seguridad cifradas y deduplicadas con BorgBackup.",
+      "icon": "drive-harddisk",
+      "type": "module",
+      "moduleId": "vorta",
+      "tryAttr": "vorta"
+    },
+    {
+      "id": "autofirma",
+      "name": "AutoFirma y FNMT",
+      "category": "Ofimática y utilidades",
+      "description": "Herramientas de firma electrónica y certificados de la Administración.",
+      "icon": "document-sign",
+      "type": "module",
+      "moduleId": "autofirma",
+      "tryAttr": null
+    },
+    {
+      "id": "spotify",
+      "name": "Spotify",
+      "category": "Multimedia",
+      "description": "Música y pódcasts en streaming.",
+      "icon": "spotify",
+      "type": "module",
+      "moduleId": "spotify",
+      "tryAttr": "spotify"
+    },
+    {
+      "id": "vlc",
+      "name": "VLC",
+      "category": "Multimedia",
+      "description": "Reproductor multimedia universal compatible con casi cualquier formato.",
+      "icon": "vlc",
+      "type": "nixpkgs",
+      "attr": "vlc",
+      "moduleId": "vlc",
+      "tryAttr": "vlc"
+    },
+    {
+      "id": "docker",
+      "name": "Docker",
+      "category": "Sistema y virtualización",
+      "description": "Motor de contenedores con Docker Compose y lazydocker configurados.",
+      "icon": "utilities-terminal",
+      "type": "module",
+      "moduleId": "docker",
+      "tryAttr": null
+    },
+    {
+      "id": "virt-manager",
+      "name": "Virt-Manager",
+      "category": "Sistema y virtualización",
+      "description": "Máquinas virtuales QEMU/KVM con TPM virtual y redirección USB.",
+      "icon": "virt-manager",
+      "type": "module",
+      "moduleId": "virt-manager",
+      "tryAttr": null
+    }
+  ]
+}
